@@ -10,7 +10,7 @@ Projeto acadêmico — Sistema de Controle Financeiro
 
 Identificação
 
-Alunos: (Johnny Robem desenvolveu 80 %),Marcela e Joao leite
+Alunos: (Johnny Robem desenvolveu 80 % do projeto !!!),Marcela e Joao leite
 Turma: (A) disciplina Mobile
 Projeto: Controle Já
 

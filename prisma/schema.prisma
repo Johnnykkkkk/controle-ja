@@ -1,0 +1,33 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../app/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Category {
+  id           Int             @id @default(autoincrement())
+  name         String
+  type         TransactionType
+  createdAt    DateTime        @default(now())
+  transactions Transaction[]
+}
+
+model Transaction {
+  id          Int             @id @default(autoincrement())
+  title       String
+  amount      Float
+  type        TransactionType
+  date        DateTime        @default(now())
+  description String?
+  categoryId  Int
+  createdAt   DateTime        @default(now())
+  category    Category        @relation(fields: [categoryId], references: [id])
+}
+
+enum TransactionType {
+  RECEITA
+  DESPESA
+}

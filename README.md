@@ -4,9 +4,9 @@
 
 
 
-Controle Já
 
-Projeto acadêmico — Sistema de Controle Financeir
+Projeto acadêmico — Sistema de Controle Financeiro
+**Controle Já**
 
 Identificação
 
